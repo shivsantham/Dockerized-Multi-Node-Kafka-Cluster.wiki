@@ -49,6 +49,6 @@ If everything is setting up correctly and working fine you will see the docker c
 acf641770822 confluent/zookeeper  "/usr/local/bin/zk-do"   3 minutes ago Up 2 minutes  0.0.0.0:2181->2181/tcp, 0.0.0.0:2888->2888/tcp, 0.0.0.0:3888->3888/tcp   zookeeper1
 
 
+**DOCKER-COMPOSE:**
 
-
-DOCKER-COMPOSE:
+In order to run the docker containers via docker-compose, please copy the docker-compose.yml file listed in node1,node2,node3 in 3 different hosts and run the command docker-compose up, this will bring the containers alive.
