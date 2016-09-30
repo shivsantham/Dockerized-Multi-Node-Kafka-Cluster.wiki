@@ -1,6 +1,6 @@
-Running multinode kafka cluster on docker containers
-Setting up a 3 node zookeeper Ensemble to form a quorum first.
+**Running Multi Node Kafka Cluster On Docker Containers**
 
+Setting up a 3 node zookeeper Ensemble to form a quorum first.
 Node1 / Host1:
 docker run --name zoo-1 -e zk_id=1 -e zk_server.1=0.0.0.0:2888:3888 -e zk_server.2=10.9.38.56:2888:3888 -e zk_server.3=10.9.38.205:2888:3888 -p 2181:2181 -p 2888:2888 -p 3888:3888 confluent/zookeeper
 
