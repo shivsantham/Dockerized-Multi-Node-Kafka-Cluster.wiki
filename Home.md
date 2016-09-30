@@ -42,7 +42,7 @@ If everything is setting up correctly and working fine you will see the docker c
 
 **CONTAINER ID IMAGE                COMMAND                  CREATED      STATUS         PORTS                                                                    NAMES**
 
-20cd4d0013cd confluent/rest-proxy "/usr/local/bin/rest-"   3 minutes ago Up 2 minutes  0.0.0.0:8082->8082/tcp                                                   restproxy1
+20cd confluent/rest-proxy "/usr/local/bin/rest"   3 minutes ago Up 2 minutes  0.0.0.0:8082->8082/tcp                                                  restproxy1
 8b8559cdd093 confluent/kafka      "/usr/local/bin/kafka"   3 minutes ago Up 2 minutes  0.0.0.0:9092->9092/tcp                                                   kafka1
 acf641770822 confluent/zookeeper  "/usr/local/bin/zk-do"   3 minutes ago Up 2 minutes  0.0.0.0:2181->2181/tcp, 0.0.0.0:2888->2888/tcp, 0.0.0.0:3888->3888/tcp   zookeeper1
 
